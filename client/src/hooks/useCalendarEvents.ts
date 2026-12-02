@@ -155,6 +155,14 @@ const STATIC_EVENTS: CalendarEvent[] = [
     location: "N. Market St., Lake Wales, FL 33853",
     description: "Outdoor event — Downtown Lake Wales",
   },
+  {
+    id: "19",
+    title: "Wycliffe Country Club (Wellington, FL)",
+    start: new Date("2027-03-27T20:00:00"),
+    end: new Date("2027-03-27T23:00:00"),
+    location: "4650 Wycliffe Country Club Dr, Wellington, FL 33449",
+    description: "Show starts 8:00 PM",
+  },
 ];
 
 export function useCalendarEvents() {
